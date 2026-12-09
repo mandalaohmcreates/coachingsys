@@ -1,0 +1,35 @@
+{
+  "session_id": "sess_13",
+  "camera_position": "cam_pos_03_side_ingress",
+  "camera_metadata": {
+    "height_m": 2.8,
+    "angle_deg": 40,
+    "desc": "Side Corridor / Ingress Door"
+  },
+  "lighting_condition": "FLICKERING_BALLAST",
+  "seating_arrangement": "LINEAR_4_COLUMN",
+  "duration_sec": 12,
+  "fps": 30,
+  "total_frames": 360,
+  "primary_scenario": "CAMERA_OBSTRUCTION",
+  "ground_truth_events": [
+    {
+      "event_type": "CAMERA_BLOCKED",
+      "start_sec": 5.0,
+      "end_sec": 9.5,
+      "duration": 4.5,
+      "track_id": 0,
+      "is_malpractice": true,
+      "category": "SYSTEM"
+    },
+    {
+      "event_type": "LOOKING_AT_CLOCK_BENIGN",
+      "start_sec": 1.0,
+      "end_sec": 2.2,
+      "duration": 1.2,
+      "track_id": 1,
+      "is_malpractice": false,
+      "category": "BENIGN"
+    }
+  ]
+}

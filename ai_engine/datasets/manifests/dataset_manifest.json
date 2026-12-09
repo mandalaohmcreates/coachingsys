@@ -1,0 +1,70 @@
+{
+  "COCO-2017": {
+    "domain": "General & Proctoring (Person, Mobile Phone, Book)",
+    "source": "https://cocodataset.org/",
+    "license": "CC BY 4.0",
+    "commercial_use": "Permitted with attribution",
+    "relevant_classes": [
+      "person",
+      "cell phone",
+      "book",
+      "backpack",
+      "laptop"
+    ],
+    "status": "integrated_via_pretrained_yolo11"
+  },
+  "WIDER-FACE": {
+    "domain": "Face Detection in Crowded Examination Halls",
+    "source": "http://shuoyang1213.me/WIDERFACE/",
+    "license": "CC BY-NC 4.0",
+    "commercial_use": "Non-commercial research only (replaced by MediaPipe Apache 2.0 in production)",
+    "status": "audited_and_substituted"
+  },
+  "MPIIGaze": {
+    "domain": "Gaze Estimation & Looking Away",
+    "source": "https://www.mpi-inf.mpg.de/departments/computer-vision-and-machine-learning/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild",
+    "license": "CC BY-NC-SA 4.0",
+    "commercial_use": "Non-commercial academic benchmark; Production uses geometric MediaPipe Iris Vectors under Apache 2.0",
+    "status": "audited_and_benchmarked"
+  },
+  "NTHU-Drowsiness": {
+    "domain": "Drowsiness & Head Nodding Detection",
+    "source": "http://cv.cs.nthu.edu.tw/php/callforpaper/category.php?net=1",
+    "license": "Academic Research Agreement",
+    "commercial_use": "Research only; Production uses real-time EAR & SolvePnP Head Pose (Euler angle thresholds)",
+    "status": "audited_and_benchmarked"
+  },
+  "Classroom-Behavior-CCTV": {
+    "domain": "Student Classroom Actions (Raising Hand, Reading, Writing, Sleeping, Talking)",
+    "source": "Roboflow Universe - Student Classroom Behavior Detection",
+    "license": "CC BY 4.0 / Public Domain",
+    "commercial_use": "Permitted",
+    "target_classes": [
+      "raising_hand",
+      "reading",
+      "writing",
+      "sleeping",
+      "talking",
+      "phone_usage",
+      "attentive"
+    ],
+    "status": "compatible_for_transfer_learning"
+  },
+  "Exam-Chit-Malpractice": {
+    "domain": "Custom Exam Malpractice (Paper Slips, Passing, Books, Concealed Notes)",
+    "source": "Custom Coaching Institute CCTV Annotation + Roboflow Universe Cheating Detection",
+    "license": "Proprietary / Authorized Institutional CCTV",
+    "commercial_use": "Permitted for Coaching Institute SaaS",
+    "target_classes": [
+      "paper_slip",
+      "folded_paper",
+      "handwritten_note",
+      "extra_book",
+      "mobile_phone",
+      "paper_passing",
+      "normal_writing",
+      "normal_hand_movement"
+    ],
+    "status": "active_custom_training"
+  }
+}

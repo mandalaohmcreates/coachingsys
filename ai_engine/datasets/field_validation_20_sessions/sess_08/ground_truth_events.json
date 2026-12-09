@@ -1,0 +1,26 @@
+{
+  "session_id": "sess_08",
+  "camera_position": "cam_pos_08_front_telephoto",
+  "camera_metadata": {
+    "height_m": 2.2,
+    "angle_deg": 20,
+    "desc": "Front Row Deep Telephoto"
+  },
+  "lighting_condition": "NIGHT_HALOGEN",
+  "seating_arrangement": "HIGH_DENSITY_30",
+  "duration_sec": 12,
+  "fps": 30,
+  "total_frames": 360,
+  "primary_scenario": "FOLDED_CHIT_APPEARANCE",
+  "ground_truth_events": [
+    {
+      "event_type": "PAPER_SLIP_OR_CHIT",
+      "start_sec": 3.0,
+      "end_sec": 7.5,
+      "duration": 4.5,
+      "track_id": 1,
+      "is_malpractice": true,
+      "category": "EXAM"
+    }
+  ]
+}

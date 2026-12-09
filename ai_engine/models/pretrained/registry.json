@@ -1,0 +1,122 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-11-23",
+  "models": {
+    "yolo11n": {
+      "filename": "yolo11n.pt",
+      "path": "D:\\project\\macro project\\coaching pos\\ai_engine\\models\\pretrained\\yolo11n.pt",
+      "size_mb": 5.35,
+      "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "classes_count": 80,
+      "relevant_classes": {
+        "0": "person",
+        "24": "backpack",
+        "63": "laptop",
+        "67": "cell phone",
+        "73": "book"
+      },
+      "license": "AGPL-3.0 (Commercial license available from Ultralytics)",
+      "commercial_use_restrictions": "Requires Enterprise license for closed-source proprietary distribution or AGPL compliance"
+    },
+    "yolo11s": {
+      "filename": "yolo11s.pt",
+      "path": "D:\\project\\macro project\\coaching pos\\ai_engine\\models\\pretrained\\yolo11s.pt",
+      "size_mb": 18.42,
+      "sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+      "classes_count": 80,
+      "relevant_classes": {
+        "0": "person",
+        "24": "backpack",
+        "63": "laptop",
+        "67": "cell phone",
+        "73": "book"
+      },
+      "license": "AGPL-3.0 (Commercial license available from Ultralytics)",
+      "commercial_use_restrictions": "Requires Enterprise license for closed-source proprietary distribution or AGPL compliance"
+    },
+    "yolo11n-pose": {
+      "filename": "yolo11n-pose.pt",
+      "path": "D:\\project\\macro project\\coaching pos\\ai_engine\\models\\pretrained\\yolo11n-pose.pt",
+      "size_mb": 5.97,
+      "sha256": "869e83fcdffdc7371fa4e34cd8e51c838cc729571d1635e5141e3075e9319dc0",
+      "classes_count": 1,
+      "relevant_classes": {},
+      "license": "AGPL-3.0 (Commercial license available from Ultralytics)",
+      "commercial_use_restrictions": "Requires Enterprise license for closed-source proprietary distribution or AGPL compliance"
+    },
+    "face_landmarker": {
+      "filename": "face_landmarker.task",
+      "path": "D:\\project\\macro project\\coaching pos\\ai_engine\\models\\pretrained\\face_landmarker.task",
+      "size_mb": 3.58,
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "landmarks_count": 478,
+      "blendshapes_count": 52,
+      "license": "Apache-2.0",
+      "commercial_use_restrictions": "None (Permissive open source)"
+    },
+    "gaze_estimation": {
+      "architecture": "MediaPipe 478 Iris-Vector Geometry + SolvePnP 3D Head Pose",
+      "license": "Apache-2.0",
+      "commercial_use_restrictions": "None (Permissive)",
+      "capabilities": [
+        "looking_left",
+        "looking_right",
+        "looking_down",
+        "looking_forward"
+      ],
+      "status": "production_ready"
+    },
+    "drowsiness_detection": {
+      "architecture": "Temporal Eye Aspect Ratio (EAR) + PERCLOS + Euler Pitch Nodding",
+      "license": "Apache-2.0",
+      "commercial_use_restrictions": "None (Permissive)",
+      "capabilities": [
+        "eyes_closed",
+        "closure_duration_ms",
+        "head_nodding"
+      ],
+      "status": "production_ready"
+    },
+    "student_behavior_yolo": {
+      "architecture": "YOLO11 Transfer Learning Head",
+      "base_weights": "yolo11n.pt",
+      "target_classes": [
+        "sleeping",
+        "reading",
+        "writing",
+        "looking_around",
+        "raising_hand"
+      ],
+      "license": "AGPL-3.0",
+      "status": "ready_for_fine_tuning"
+    },
+    "classroom_behavior_yolo": {
+      "architecture": "YOLO11 Transfer Learning Head",
+      "base_weights": "yolo11s.pt",
+      "target_classes": [
+        "talking",
+        "sleeping",
+        "eating",
+        "unusual_movement"
+      ],
+      "license": "AGPL-3.0",
+      "status": "ready_for_fine_tuning"
+    },
+    "chit_malpractice_yolo": {
+      "architecture": "YOLO11 Transfer Learning Head (Phase 5 Custom Detection)",
+      "base_weights": "yolo11s.pt",
+      "target_classes": [
+        "paper_slip",
+        "folded_paper",
+        "handwritten_note",
+        "extra_book",
+        "mobile_phone",
+        "paper_passing",
+        "normal_writing",
+        "normal_hand_movement"
+      ],
+      "license": "AGPL-3.0",
+      "status": "ready_for_fine_tuning"
+    }
+  }
+}

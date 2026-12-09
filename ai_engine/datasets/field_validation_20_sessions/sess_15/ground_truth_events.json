@@ -1,0 +1,35 @@
+{
+  "session_id": "sess_15",
+  "camera_position": "cam_pos_05_podium_invigilator",
+  "camera_metadata": {
+    "height_m": 1.8,
+    "angle_deg": 15,
+    "desc": "Teacher Podium Eye-Level"
+  },
+  "lighting_condition": "BACKLIT_SOLAR",
+  "seating_arrangement": "CLUSTER_PODS",
+  "duration_sec": 12,
+  "fps": 30,
+  "total_frames": 360,
+  "primary_scenario": "LOOKING_LEFT",
+  "ground_truth_events": [
+    {
+      "event_type": "BRIEF_LOOK_LEFT",
+      "start_sec": 3.0,
+      "end_sec": 4.2,
+      "duration": 1.2,
+      "track_id": 1,
+      "is_malpractice": false,
+      "category": "BENIGN"
+    },
+    {
+      "event_type": "LOOKING_AT_CLOCK_BENIGN",
+      "start_sec": 1.0,
+      "end_sec": 2.2,
+      "duration": 1.2,
+      "track_id": 1,
+      "is_malpractice": false,
+      "category": "BENIGN"
+    }
+  ]
+}

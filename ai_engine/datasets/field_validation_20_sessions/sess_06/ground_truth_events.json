@@ -1,0 +1,26 @@
+{
+  "session_id": "sess_06",
+  "camera_position": "cam_pos_06_corner_wide",
+  "camera_metadata": {
+    "height_m": 3.0,
+    "angle_deg": 50,
+    "desc": "North-East Corner Wide Angle"
+  },
+  "lighting_condition": "LOW_LIGHT_150LUX",
+  "seating_arrangement": "STAGGERED_GRID",
+  "duration_sec": 12,
+  "fps": 30,
+  "total_frames": 360,
+  "primary_scenario": "UNAUTHORIZED_BOOK_USAGE",
+  "ground_truth_events": [
+    {
+      "event_type": "UNAUTHORIZED_BOOK",
+      "start_sec": 2.0,
+      "end_sec": 7.5,
+      "duration": 5.5,
+      "track_id": 1,
+      "is_malpractice": true,
+      "category": "EXAM"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "session_id": "sess_10",
+  "camera_position": "cam_pos_10_back_corner",
+  "camera_metadata": {
+    "height_m": 3.2,
+    "angle_deg": 55,
+    "desc": "South-West Corner High Mount"
+  },
+  "lighting_condition": "WINDOW_GLARE",
+  "seating_arrangement": "STAGGERED_GRID",
+  "duration_sec": 12,
+  "fps": 30,
+  "total_frames": 360,
+  "primary_scenario": "HAND_MOVEMENT_UNDER_DESK",
+  "ground_truth_events": [
+    {
+      "event_type": "HANDS_UNDER_DESK",
+      "start_sec": 3.0,
+      "end_sec": 7.0,
+      "duration": 4.0,
+      "track_id": 1,
+      "is_malpractice": true,
+      "category": "EXAM"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "session_id": "sess_04",
+  "camera_position": "cam_pos_04_rear_elevated",
+  "camera_metadata": {
+    "height_m": 3.5,
+    "angle_deg": 45,
+    "desc": "Rear Wall Elevated (Desks 5-12)"
+  },
+  "lighting_condition": "ARTIFICIAL_LED",
+  "seating_arrangement": "HIGH_DENSITY_30",
+  "duration_sec": 12,
+  "fps": 30,
+  "total_frames": 360,
+  "primary_scenario": "REPEATEDLY_LOOKING_AT_NEIGHBOR",
+  "ground_truth_events": [
+    {
+      "event_type": "REPEATED_HEAD_TURN",
+      "start_sec": 2.5,
+      "end_sec": 7.0,
+      "duration": 4.5,
+      "track_id": 1,
+      "is_malpractice": true,
+      "category": "EXAM"
+    }
+  ]
+}

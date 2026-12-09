@@ -1,0 +1,16 @@
+{
+  "session_id": "sess_14",
+  "camera_position": "cam_pos_04_rear_elevated",
+  "camera_metadata": {
+    "height_m": 3.5,
+    "angle_deg": 45,
+    "desc": "Rear Wall Elevated (Desks 5-12)"
+  },
+  "lighting_condition": "LOW_LIGHT_150LUX",
+  "seating_arrangement": "STAGGERED_GRID",
+  "duration_sec": 12,
+  "fps": 30,
+  "total_frames": 360,
+  "primary_scenario": "NORMAL_WRITING",
+  "ground_truth_events": []
+}

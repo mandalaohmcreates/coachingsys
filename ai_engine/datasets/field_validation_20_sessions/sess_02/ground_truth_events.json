@@ -1,0 +1,26 @@
+{
+  "session_id": "sess_02",
+  "camera_position": "cam_pos_02_overhead_center",
+  "camera_metadata": {
+    "height_m": 4.0,
+    "angle_deg": 65,
+    "desc": "Ceiling Overhead Center"
+  },
+  "lighting_condition": "WINDOW_GLARE",
+  "seating_arrangement": "STAGGERED_GRID",
+  "duration_sec": 12,
+  "fps": 30,
+  "total_frames": 360,
+  "primary_scenario": "LOOKING_RIGHT",
+  "ground_truth_events": [
+    {
+      "event_type": "BRIEF_LOOK_RIGHT",
+      "start_sec": 4.0,
+      "end_sec": 5.1,
+      "duration": 1.1,
+      "track_id": 1,
+      "is_malpractice": false,
+      "category": "BENIGN"
+    }
+  ]
+}

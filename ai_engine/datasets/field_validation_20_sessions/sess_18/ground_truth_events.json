@@ -1,0 +1,26 @@
+{
+  "session_id": "sess_18",
+  "camera_position": "cam_pos_08_front_telephoto",
+  "camera_metadata": {
+    "height_m": 2.2,
+    "angle_deg": 20,
+    "desc": "Front Row Deep Telephoto"
+  },
+  "lighting_condition": "WINDOW_GLARE",
+  "seating_arrangement": "STAGGERED_GRID",
+  "duration_sec": 12,
+  "fps": 30,
+  "total_frames": 360,
+  "primary_scenario": "REPEATEDLY_LOOKING_AT_NEIGHBOR",
+  "ground_truth_events": [
+    {
+      "event_type": "REPEATED_HEAD_TURN",
+      "start_sec": 2.5,
+      "end_sec": 7.0,
+      "duration": 4.5,
+      "track_id": 1,
+      "is_malpractice": true,
+      "category": "EXAM"
+    }
+  ]
+}

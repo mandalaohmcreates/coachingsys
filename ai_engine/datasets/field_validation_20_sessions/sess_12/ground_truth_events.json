@@ -1,0 +1,26 @@
+{
+  "session_id": "sess_12",
+  "camera_position": "cam_pos_02_overhead_center",
+  "camera_metadata": {
+    "height_m": 4.0,
+    "angle_deg": 65,
+    "desc": "Ceiling Overhead Center"
+  },
+  "lighting_condition": "ARTIFICIAL_LED",
+  "seating_arrangement": "HIGH_DENSITY_30",
+  "duration_sec": 12,
+  "fps": 30,
+  "total_frames": 360,
+  "primary_scenario": "MULTIPLE_PEOPLE_IN_FRAME",
+  "ground_truth_events": [
+    {
+      "event_type": "MULTIPLE_PERSONS_AT_DESK",
+      "start_sec": 3.5,
+      "end_sec": 9.0,
+      "duration": 5.5,
+      "track_id": 1,
+      "is_malpractice": true,
+      "category": "EXAM"
+    }
+  ]
+}

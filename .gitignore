@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Next.js Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# AI Model Weights, Datasets & Runtime Outputs (download via pipeline scripts)
+*.pt
+*.pth
+*.onnx
+*.bin
+*.task
+runs/
+ai_engine/datasets/field_validation_20_sessions/**/*.avi
+ai_engine/reports/audit_videos/
+ai_engine/reports/prediction_samples/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+# Coaching Institute Classroom Monitoring: Student Action Recognition
+# Phase 4 & 7: Behavior Detection YOLO
+path: D:/project/macro project/coaching pos/ai_engine/datasets/processed/classroom_monitoring
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: attentive
+  1: sleeping
+  2: reading
+  3: writing
+  4: talking
+  5: phone_usage
+  6: head_down
+  7: raising_hand
+  8: unusual_movement
+
+nc: 9

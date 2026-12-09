@@ -1,0 +1,18 @@
+# Coaching Institute AI Exam Proctoring: Chit & Malpractice Detection
+# Phase 5: Custom YOLO Transfer Learning
+path: D:/project/macro project/coaching pos/ai_engine/datasets/processed/exam_proctoring
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: paper_slip
+  1: folded_paper
+  2: handwritten_note
+  3: extra_book
+  4: mobile_phone
+  5: paper_passing
+  6: normal_writing
+  7: normal_hand_movement
+
+nc: 8
